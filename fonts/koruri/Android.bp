@@ -1,0 +1,41 @@
+//
+// SPDX-FileCopyrightText: 2023-2026 The FlokoROM Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+package {
+    default_applicable_licenses: ["vendor_koruri-addons_license"],
+}
+
+// prebuilt_font installs into <partition>/fonts. product_specific is required:
+// SystemFonts.OEM_FONT_DIR is /product/fonts, which is where the families
+// declared in /product/etc/fonts_customization.xml are resolved from.
+prebuilt_font {
+    name: "Koruri-Light.ttf",
+    src: "Koruri-Light.ttf",
+    product_specific: true,
+}
+
+prebuilt_font {
+    name: "Koruri-Regular.ttf",
+    src: "Koruri-Regular.ttf",
+    product_specific: true,
+}
+
+prebuilt_font {
+    name: "Koruri-Semibold.ttf",
+    src: "Koruri-Semibold.ttf",
+    product_specific: true,
+}
+
+prebuilt_font {
+    name: "Koruri-Bold.ttf",
+    src: "Koruri-Bold.ttf",
+    product_specific: true,
+}
+
+prebuilt_font {
+    name: "Koruri-Extrabold.ttf",
+    src: "Koruri-Extrabold.ttf",
+    product_specific: true,
+}

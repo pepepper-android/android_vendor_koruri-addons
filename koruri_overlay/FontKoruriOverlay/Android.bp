@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: 2023-2026 The FlokoROM Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+package {
+    default_applicable_licenses: ["vendor_koruri-addons_license"],
+}
+
+runtime_resource_overlay {
+    name: "FontKoruriOverlay",
+    theme: "FontKoruri",
+    product_specific: true,
+}
