@@ -5,10 +5,12 @@
 #   $(call inherit-product-if-exists, vendor/koruri-addons/koruri.mk)
 #
 # Note: the "koruri" font family itself is declared in
-# /product/etc/fonts_customization.xml, which LineageOS owns
-# (packages/overlays/Lineage/fonts/etc/fonts_customization.xml). Only one
-# module may install that file, so FlokoROM patches the koruri family into
-# Lineage's copy instead of shipping a second one here.
+# /product/etc/fonts_customization.xml, which the base ROM owns. Only one module
+# may install that file, so FlokoROM patches the koruri family into the base's
+# copy instead of shipping a second one here. On crDroid that copy lives in
+# vendor/addons/prebuilt/product/etc/fonts_customization.xml (patch/vendor_addons.diff);
+# on LineageOS it was packages/overlays/Lineage/fonts/etc/fonts_customization.xml,
+# a project crDroid does not have.
 
 # Koruri-*.ttf -> /product/fonts
 $(call inherit-product, vendor/koruri-addons/fonts/koruri/fonts.mk)
